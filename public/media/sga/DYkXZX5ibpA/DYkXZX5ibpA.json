@@ -1,0 +1,374 @@
+{
+    "instaloader": {
+        "node_type": "Post",
+        "version": "4.16.1"
+    },
+    "node": {
+        "__isXIGPolarisMedia": "XIGPolarisCarouselMedia",
+        "__module_component_PolarisLoggedOutDesktopWWWMedia_media_carouselModule": {
+            "__dr": "PolarisLoggedOutDesktopWWWCarouselMedia.react"
+        },
+        "__module_operation_PolarisLoggedOutDesktopWWWMedia_media_carouselModule": {
+            "__dr": "PolarisLoggedOutDesktopWWWCarouselMedia_media$normalization.graphql"
+        },
+        "__typename": "GraphSidecar",
+        "accessibility_caption": "Photo by @sga.rchitects on May 20, 2026.",
+        "ai_label_info": null,
+        "caption": {
+            "created_at": 1779296773,
+            "has_translation": null,
+            "pk": "18116093572802563",
+            "text": "Captures from a recently completed Residential Project"
+        },
+        "caption_is_edited": true,
+        "carousel_media": [
+            {
+                "__isXIGPolarisMedia": "XIGPolarisImageMedia",
+                "__typename": "XIGPolarisImageMedia",
+                "accessibility_caption": "Photo by @sga.rchitects on May 20, 2026.",
+                "caption": null,
+                "code": "DYkXQD7pa2i",
+                "display_uri": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWCKQ3rckKNQJejWISHKJ7_BrtCFCjLcEeYwS5lYcjvwA&oe=6B29B325",
+                "id": "POLARIS_3901345436013014434",
+                "image_versions2": {
+                    "additional_candidates": null,
+                    "candidates": [
+                        {
+                            "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5ETSJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWpqxDfFP9xD421rO77HWk31GhBcMaLV9uYHEph1PsSyA&oe=6B29B325"
+                        },
+                        {
+                            "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=dst-jpg_e35_p1080x1080_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXxIBAuxguKWzKC0-HSWq3wdL-wmcUSpczfRskoYVrwbw&oe=6B29B325"
+                        },
+                        {
+                            "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=dst-jpg_e35_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXpGDLsvVOyrBvcwnLJ-vH-TzdCqPkDcFP0mZv8C47vYw&oe=6B29B325"
+                        },
+                        {
+                            "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fdiJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXwiiDqweM1l0vGc2xBT5R8C_cKyWaDQpbadU4S6ZttQg&oe=6B29B325"
+                        },
+                        {
+                            "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUl_Etbf4B1OvSxiFS3TWCfRJz6NjNXu1UR8cE5yhBz2A&oe=6B29B325"
+                        },
+                        {
+                            "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=dst-jpg_e35_p320x320_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUIO71T2sgwASNMruIxcFt7vHcoPjQHIIegpfYEWUDXmw&oe=6B29B325"
+                        },
+                        {
+                            "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=dst-jpg_e35_s320x320_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUoY886jEHC1-o1bQq_sEM75g8sOogzEQOa6hife4HGQw&oe=6B29B325"
+                        },
+                        {
+                            "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s1080x1080_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWhotsjtGOSWSnlyMZYUfperSflJrrXrGdPhmr9rYypFw&oe=6B29B325"
+                        },
+                        {
+                            "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s750x750_sh2.08_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fZyJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXn-FEgHC7Ls8P4C6O8CsTiCyZF3lg0NmMKHIfJplADGQ&oe=6B29B325"
+                        },
+                        {
+                            "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s640x640_sh2.08_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fZyJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUXWV3J6PaGLX87obhM1kkqe9E_kXNRr-J4dTtJF9Kelg&oe=6B29B325"
+                        },
+                        {
+                            "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s480x480_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQV7N3wQMy3CIjl_sF1rBWEIwYLsjtOqECLWUcIYk8cOFQ&oe=6B29B325"
+                        },
+                        {
+                            "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s320x320_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQW-ZjFQpX6Pulh1FUkDuLdXT1G-1-dRP7uVyv3zQdEJwQ&oe=6B29B325"
+                        },
+                        {
+                            "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s240x240_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWEe73DNs0s4Kl6Yz27ntHqzbyMbl5K0kXCMFSNl5plKQ&oe=6B29B325"
+                        },
+                        {
+                            "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWwBxsVDXCz8hGPMMnIsRQQmtjudxb1Anw0p0pPPtkeIg&oe=6B29B325"
+                        }
+                    ]
+                },
+                "media_type": 1,
+                "original_height": 1920,
+                "original_width": 1440,
+                "pk": "3901345436013014434",
+                "usertags": {
+                    "in": []
+                }
+            },
+            {
+                "__isXIGPolarisMedia": "XIGPolarisImageMedia",
+                "__typename": "XIGPolarisImageMedia",
+                "accessibility_caption": "Photo by @sga.rchitects on May 20, 2026.",
+                "caption": null,
+                "code": "DYkXQH4JMfH",
+                "display_uri": "https://scontent-del2-3.cdninstagram.com/v/t51.82787-15/704608942_18045475382773200_4762337968724516401_n.heic?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=JbfqK1Vpiu4Q7kNvwEEEzS8&_nc_oc=AdqfwZ0pMXfhf6Sj56Epp_fuHolEUKW0yn3jlhaGZC8crGMA7VSEwexfn723qnTn0tTqYM_BV32y5Vup-r4zj4XL&_nc_zt=23&_nc_ht=scontent-del2-3.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWp6dujetDd8nPzds9rvkkuAQDr9R1RW94BtnKkKIV4qw&oe=6B299299",
+                "id": "POLARIS_3901345440249202631",
+                "image_versions2": {
+                    "additional_candidates": null,
+                    "candidates": [
+                        {
+                            "url": "https://scontent-del2-3.cdninstagram.com/v/t51.82787-15/704608942_18045475382773200_4762337968724516401_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0MDI0OTIwMjYzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5ETSJ9&_nc_ohc=JbfqK1Vpiu4Q7kNvwEEEzS8&_nc_oc=AdqfwZ0pMXfhf6Sj56Epp_fuHolEUKW0yn3jlhaGZC8crGMA7VSEwexfn723qnTn0tTqYM_BV32y5Vup-r4zj4XL&_nc_zt=23&_nc_ht=scontent-del2-3.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQV7uB823EV-TqI3flmH0oMprVZa9P9hH5XvBDEcMsOUew&oe=6B299299"
+                        },
+                        {
+                            "url": "https://scontent-del2-3.cdninstagram.com/v/t51.82787-15/704608942_18045475382773200_4762337968724516401_n.heic?stp=dst-jpg_e35_p1080x1080_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0MDI0OTIwMjYzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=JbfqK1Vpiu4Q7kNvwEEEzS8&_nc_oc=AdqfwZ0pMXfhf6Sj56Epp_fuHolEUKW0yn3jlhaGZC8crGMA7VSEwexfn723qnTn0tTqYM_BV32y5Vup-r4zj4XL&_nc_zt=23&_nc_ht=scontent-del2-3.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXgObSEox_Dpa77VkCeO6k883TVBJWrULxRJhomBOolwQ&oe=6B299299"
+                        },
+                        {
+                            "url": "https://scontent-del2-3.cdninstagram.com/v/t51.82787-15/704608942_18045475382773200_4762337968724516401_n.heic?stp=dst-jpg_e35_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0MDI0OTIwMjYzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=JbfqK1Vpiu4Q7kNvwEEEzS8&_nc_oc=AdqfwZ0pMXfhf6Sj56Epp_fuHolEUKW0yn3jlhaGZC8crGMA7VSEwexfn723qnTn0tTqYM_BV32y5Vup-r4zj4XL&_nc_zt=23&_nc_ht=scontent-del2-3.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWQr5AmyHlZPEpP_mE-4_6wLFPtoAwIn9znr87DLxSV8Q&oe=6B299299"
+                        },
+                        {
+                            "url": "https://scontent-del2-3.cdninstagram.com/v/t51.82787-15/704608942_18045475382773200_4762337968724516401_n.heic?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0MDI0OTIwMjYzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fdiJ9&_nc_ohc=JbfqK1Vpiu4Q7kNvwEEEzS8&_nc_oc=AdqfwZ0pMXfhf6Sj56Epp_fuHolEUKW0yn3jlhaGZC8crGMA7VSEwexfn723qnTn0tTqYM_BV32y5Vup-r4zj4XL&_nc_zt=23&_nc_ht=scontent-del2-3.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWKg1KgAM5hz_FQ6_mLyXeGjCfnDRhhnzy_QnY21DvkKg&oe=6B299299"
+                        },
+                        {
+                            "url": "https://scontent-del2-3.cdninstagram.com/v/t51.82787-15/704608942_18045475382773200_4762337968724516401_n.heic?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0MDI0OTIwMjYzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=JbfqK1Vpiu4Q7kNvwEEEzS8&_nc_oc=AdqfwZ0pMXfhf6Sj56Epp_fuHolEUKW0yn3jlhaGZC8crGMA7VSEwexfn723qnTn0tTqYM_BV32y5Vup-r4zj4XL&_nc_zt=23&_nc_ht=scontent-del2-3.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVxmHSN_PqpMKAoGsXPhHQ-0mKA3Zk94Aws4ayFl53XcQ&oe=6B299299"
+                        },
+                        {
+                            "url": "https://scontent-del2-3.cdninstagram.com/v/t51.82787-15/704608942_18045475382773200_4762337968724516401_n.heic?stp=dst-jpg_e35_p320x320_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0MDI0OTIwMjYzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=JbfqK1Vpiu4Q7kNvwEEEzS8&_nc_oc=AdqfwZ0pMXfhf6Sj56Epp_fuHolEUKW0yn3jlhaGZC8crGMA7VSEwexfn723qnTn0tTqYM_BV32y5Vup-r4zj4XL&_nc_zt=23&_nc_ht=scontent-del2-3.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWgtrVRgdR1PyXAObjjG6eadw-zhukI_ChTA5Vnwp5v_A&oe=6B299299"
+                        },
+                        {
+                            "url": "https://scontent-del2-3.cdninstagram.com/v/t51.82787-15/704608942_18045475382773200_4762337968724516401_n.heic?stp=dst-jpg_e35_s320x320_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0MDI0OTIwMjYzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=JbfqK1Vpiu4Q7kNvwEEEzS8&_nc_oc=AdqfwZ0pMXfhf6Sj56Epp_fuHolEUKW0yn3jlhaGZC8crGMA7VSEwexfn723qnTn0tTqYM_BV32y5Vup-r4zj4XL&_nc_zt=23&_nc_ht=scontent-del2-3.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXm8i_pe8hEwn4HaQ1H2KbNSA0wgzKB4GRwiIe79GkvNw&oe=6B299299"
+                        },
+                        {
+                            "url": "https://scontent-del2-3.cdninstagram.com/v/t51.82787-15/704608942_18045475382773200_4762337968724516401_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s1080x1080_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0MDI0OTIwMjYzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=JbfqK1Vpiu4Q7kNvwEEEzS8&_nc_oc=AdqfwZ0pMXfhf6Sj56Epp_fuHolEUKW0yn3jlhaGZC8crGMA7VSEwexfn723qnTn0tTqYM_BV32y5Vup-r4zj4XL&_nc_zt=23&_nc_ht=scontent-del2-3.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWhT5mEpE9XGrpbIMb5_Bk5wmUeEdrHfXskzPDY9fWRcQ&oe=6B299299"
+                        },
+                        {
+                            "url": "https://scontent-del2-3.cdninstagram.com/v/t51.82787-15/704608942_18045475382773200_4762337968724516401_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s750x750_sh2.08_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0MDI0OTIwMjYzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fZyJ9&_nc_ohc=JbfqK1Vpiu4Q7kNvwEEEzS8&_nc_oc=AdqfwZ0pMXfhf6Sj56Epp_fuHolEUKW0yn3jlhaGZC8crGMA7VSEwexfn723qnTn0tTqYM_BV32y5Vup-r4zj4XL&_nc_zt=23&_nc_ht=scontent-del2-3.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQX5tZ0rKqC2Gpgb9NnXvH4DAa4h0O9aVnl3Ug6pKjKbLA&oe=6B299299"
+                        },
+                        {
+                            "url": "https://scontent-del2-3.cdninstagram.com/v/t51.82787-15/704608942_18045475382773200_4762337968724516401_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s640x640_sh2.08_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0MDI0OTIwMjYzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fZyJ9&_nc_ohc=JbfqK1Vpiu4Q7kNvwEEEzS8&_nc_oc=AdqfwZ0pMXfhf6Sj56Epp_fuHolEUKW0yn3jlhaGZC8crGMA7VSEwexfn723qnTn0tTqYM_BV32y5Vup-r4zj4XL&_nc_zt=23&_nc_ht=scontent-del2-3.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXk695AEWBxQLoWymWAE_Etb0U2iFMQV36eBT82hQeKmA&oe=6B299299"
+                        },
+                        {
+                            "url": "https://scontent-del2-3.cdninstagram.com/v/t51.82787-15/704608942_18045475382773200_4762337968724516401_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s480x480_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0MDI0OTIwMjYzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=JbfqK1Vpiu4Q7kNvwEEEzS8&_nc_oc=AdqfwZ0pMXfhf6Sj56Epp_fuHolEUKW0yn3jlhaGZC8crGMA7VSEwexfn723qnTn0tTqYM_BV32y5Vup-r4zj4XL&_nc_zt=23&_nc_ht=scontent-del2-3.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQX06rq6fUBCm4ftRe3FKu6-hAOAhOjJWPyTTfJyZVVh9w&oe=6B299299"
+                        },
+                        {
+                            "url": "https://scontent-del2-3.cdninstagram.com/v/t51.82787-15/704608942_18045475382773200_4762337968724516401_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s320x320_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0MDI0OTIwMjYzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=JbfqK1Vpiu4Q7kNvwEEEzS8&_nc_oc=AdqfwZ0pMXfhf6Sj56Epp_fuHolEUKW0yn3jlhaGZC8crGMA7VSEwexfn723qnTn0tTqYM_BV32y5Vup-r4zj4XL&_nc_zt=23&_nc_ht=scontent-del2-3.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWpRJmsb-CajmwB04EAc8xAyQX9gpu3xFPfCA6CVJyRWw&oe=6B299299"
+                        },
+                        {
+                            "url": "https://scontent-del2-3.cdninstagram.com/v/t51.82787-15/704608942_18045475382773200_4762337968724516401_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s240x240_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0MDI0OTIwMjYzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=JbfqK1Vpiu4Q7kNvwEEEzS8&_nc_oc=AdqfwZ0pMXfhf6Sj56Epp_fuHolEUKW0yn3jlhaGZC8crGMA7VSEwexfn723qnTn0tTqYM_BV32y5Vup-r4zj4XL&_nc_zt=23&_nc_ht=scontent-del2-3.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVYSO-v37csj30MxKkS2TcUOLUa7xeZUTsiu3cgohiaSw&oe=6B299299"
+                        },
+                        {
+                            "url": "https://scontent-del2-3.cdninstagram.com/v/t51.82787-15/704608942_18045475382773200_4762337968724516401_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0MDI0OTIwMjYzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=JbfqK1Vpiu4Q7kNvwEEEzS8&_nc_oc=AdqfwZ0pMXfhf6Sj56Epp_fuHolEUKW0yn3jlhaGZC8crGMA7VSEwexfn723qnTn0tTqYM_BV32y5Vup-r4zj4XL&_nc_zt=23&_nc_ht=scontent-del2-3.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXpsJHdc9DByOa6uMx1jYCD9pEqZUjtrbvxI1juvi4xig&oe=6B299299"
+                        }
+                    ]
+                },
+                "media_type": 1,
+                "original_height": 1920,
+                "original_width": 1440,
+                "pk": "3901345440249202631",
+                "usertags": {
+                    "in": []
+                }
+            },
+            {
+                "__isXIGPolarisMedia": "XIGPolarisImageMedia",
+                "__typename": "XIGPolarisImageMedia",
+                "accessibility_caption": "Photo by @sga.rchitects on May 20, 2026.",
+                "caption": null,
+                "code": "DYkXQQuJkej",
+                "display_uri": "https://scontent-del3-2.cdninstagram.com/v/t51.82787-15/704681284_18045475391773200_4563136281444970724_n.heic?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=s2-ERUgpQcMQ7kNvwHqHXoF&_nc_oc=AdrUawzeWtxEZYKULWhyJTrqNzEWuKPd8bm1AOCPy9JM-WzMR7gGl1zP1qWEvGwWW9JZZqFdRxP1GECGeHODZQWU&_nc_zt=23&_nc_ht=scontent-del3-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUT8L5DmUJ1BL7xbEwG8DiA7cVxso5Q9AxCAKXFK2a7aw&oe=6B298617",
+                "id": "POLARIS_3901345449745205155",
+                "image_versions2": {
+                    "additional_candidates": null,
+                    "candidates": [
+                        {
+                            "url": "https://scontent-del3-2.cdninstagram.com/v/t51.82787-15/704681284_18045475391773200_4563136281444970724_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0OTc0NTIwNTE1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5ETSJ9&_nc_ohc=s2-ERUgpQcMQ7kNvwHqHXoF&_nc_oc=AdrUawzeWtxEZYKULWhyJTrqNzEWuKPd8bm1AOCPy9JM-WzMR7gGl1zP1qWEvGwWW9JZZqFdRxP1GECGeHODZQWU&_nc_zt=23&_nc_ht=scontent-del3-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWDVpid_FZs72AzFrsxDfVP2JG0pOjUmR58M_KMhznXMw&oe=6B298617"
+                        },
+                        {
+                            "url": "https://scontent-del3-2.cdninstagram.com/v/t51.82787-15/704681284_18045475391773200_4563136281444970724_n.heic?stp=dst-jpg_e35_p1080x1080_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0OTc0NTIwNTE1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=s2-ERUgpQcMQ7kNvwHqHXoF&_nc_oc=AdrUawzeWtxEZYKULWhyJTrqNzEWuKPd8bm1AOCPy9JM-WzMR7gGl1zP1qWEvGwWW9JZZqFdRxP1GECGeHODZQWU&_nc_zt=23&_nc_ht=scontent-del3-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVzyS_iwPw5RZ6pN5sFyCgl_WfWh1IjXlTICOvBXpt5yg&oe=6B298617"
+                        },
+                        {
+                            "url": "https://scontent-del3-2.cdninstagram.com/v/t51.82787-15/704681284_18045475391773200_4563136281444970724_n.heic?stp=dst-jpg_e35_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0OTc0NTIwNTE1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=s2-ERUgpQcMQ7kNvwHqHXoF&_nc_oc=AdrUawzeWtxEZYKULWhyJTrqNzEWuKPd8bm1AOCPy9JM-WzMR7gGl1zP1qWEvGwWW9JZZqFdRxP1GECGeHODZQWU&_nc_zt=23&_nc_ht=scontent-del3-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUfUbGywCfbsylkF7kzbyIIIynuJ6_krmkSpfdYOzwnhA&oe=6B298617"
+                        },
+                        {
+                            "url": "https://scontent-del3-2.cdninstagram.com/v/t51.82787-15/704681284_18045475391773200_4563136281444970724_n.heic?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0OTc0NTIwNTE1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fdiJ9&_nc_ohc=s2-ERUgpQcMQ7kNvwHqHXoF&_nc_oc=AdrUawzeWtxEZYKULWhyJTrqNzEWuKPd8bm1AOCPy9JM-WzMR7gGl1zP1qWEvGwWW9JZZqFdRxP1GECGeHODZQWU&_nc_zt=23&_nc_ht=scontent-del3-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQW7oxzQKNfF_ETZu8Kxknm2-njpFjUEfXX0i_OWPXjXPQ&oe=6B298617"
+                        },
+                        {
+                            "url": "https://scontent-del3-2.cdninstagram.com/v/t51.82787-15/704681284_18045475391773200_4563136281444970724_n.heic?stp=dst-jpg_e35_p480x480_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0OTc0NTIwNTE1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=s2-ERUgpQcMQ7kNvwHqHXoF&_nc_oc=AdrUawzeWtxEZYKULWhyJTrqNzEWuKPd8bm1AOCPy9JM-WzMR7gGl1zP1qWEvGwWW9JZZqFdRxP1GECGeHODZQWU&_nc_zt=23&_nc_ht=scontent-del3-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVwUjyBKUv7YnEMM9a-cXVa7W8fv5mprOF6e-OYfoEanA&oe=6B298617"
+                        },
+                        {
+                            "url": "https://scontent-del3-2.cdninstagram.com/v/t51.82787-15/704681284_18045475391773200_4563136281444970724_n.heic?stp=dst-jpg_e35_p320x320_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0OTc0NTIwNTE1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=s2-ERUgpQcMQ7kNvwHqHXoF&_nc_oc=AdrUawzeWtxEZYKULWhyJTrqNzEWuKPd8bm1AOCPy9JM-WzMR7gGl1zP1qWEvGwWW9JZZqFdRxP1GECGeHODZQWU&_nc_zt=23&_nc_ht=scontent-del3-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQX6RGjsV9cZ52bl1PeQFxsbpjeipcho5K66Tuy1Gp451g&oe=6B298617"
+                        },
+                        {
+                            "url": "https://scontent-del3-2.cdninstagram.com/v/t51.82787-15/704681284_18045475391773200_4563136281444970724_n.heic?stp=dst-jpg_e35_p240x240_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0OTc0NTIwNTE1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=s2-ERUgpQcMQ7kNvwHqHXoF&_nc_oc=AdrUawzeWtxEZYKULWhyJTrqNzEWuKPd8bm1AOCPy9JM-WzMR7gGl1zP1qWEvGwWW9JZZqFdRxP1GECGeHODZQWU&_nc_zt=23&_nc_ht=scontent-del3-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWwr5-5nBFBhDL0yYplqxGc6shWop4tx9RBQ6EJqh9O0Q&oe=6B298617"
+                        },
+                        {
+                            "url": "https://scontent-del3-2.cdninstagram.com/v/t51.82787-15/704681284_18045475391773200_4563136281444970724_n.heic?stp=c0.126.1440.1440a_dst-jpg_e35_s1080x1080_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0OTc0NTIwNTE1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=s2-ERUgpQcMQ7kNvwHqHXoF&_nc_oc=AdrUawzeWtxEZYKULWhyJTrqNzEWuKPd8bm1AOCPy9JM-WzMR7gGl1zP1qWEvGwWW9JZZqFdRxP1GECGeHODZQWU&_nc_zt=23&_nc_ht=scontent-del3-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUpAI6m4jwNT4BFRE6_BiTQHj7-MsXNi4YMrwVGomtPVw&oe=6B298617"
+                        },
+                        {
+                            "url": "https://scontent-del3-2.cdninstagram.com/v/t51.82787-15/704681284_18045475391773200_4563136281444970724_n.heic?stp=c0.126.1440.1440a_dst-jpg_e35_s750x750_sh2.08_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0OTc0NTIwNTE1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fZyJ9&_nc_ohc=s2-ERUgpQcMQ7kNvwHqHXoF&_nc_oc=AdrUawzeWtxEZYKULWhyJTrqNzEWuKPd8bm1AOCPy9JM-WzMR7gGl1zP1qWEvGwWW9JZZqFdRxP1GECGeHODZQWU&_nc_zt=23&_nc_ht=scontent-del3-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUbZj3UYjd9tSYienUmMjn6cVcTa1-BynquXk1ggjZ6bg&oe=6B298617"
+                        },
+                        {
+                            "url": "https://scontent-del3-2.cdninstagram.com/v/t51.82787-15/704681284_18045475391773200_4563136281444970724_n.heic?stp=c0.126.1440.1440a_dst-jpg_e35_s640x640_sh2.08_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0OTc0NTIwNTE1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fZyJ9&_nc_ohc=s2-ERUgpQcMQ7kNvwHqHXoF&_nc_oc=AdrUawzeWtxEZYKULWhyJTrqNzEWuKPd8bm1AOCPy9JM-WzMR7gGl1zP1qWEvGwWW9JZZqFdRxP1GECGeHODZQWU&_nc_zt=23&_nc_ht=scontent-del3-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXKFSibStB205RIxEeFSO2OrvxTd61Cjpn9deqJMP9KcA&oe=6B298617"
+                        },
+                        {
+                            "url": "https://scontent-del3-2.cdninstagram.com/v/t51.82787-15/704681284_18045475391773200_4563136281444970724_n.heic?stp=c0.126.1440.1440a_dst-jpg_e35_s480x480_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0OTc0NTIwNTE1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=s2-ERUgpQcMQ7kNvwHqHXoF&_nc_oc=AdrUawzeWtxEZYKULWhyJTrqNzEWuKPd8bm1AOCPy9JM-WzMR7gGl1zP1qWEvGwWW9JZZqFdRxP1GECGeHODZQWU&_nc_zt=23&_nc_ht=scontent-del3-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXxg-2Y6Tt9YmAcdEl_TiqL0TcnXuJQASc5dtpqTG15Ig&oe=6B298617"
+                        },
+                        {
+                            "url": "https://scontent-del3-2.cdninstagram.com/v/t51.82787-15/704681284_18045475391773200_4563136281444970724_n.heic?stp=c0.126.1440.1440a_dst-jpg_e35_s320x320_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0OTc0NTIwNTE1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=s2-ERUgpQcMQ7kNvwHqHXoF&_nc_oc=AdrUawzeWtxEZYKULWhyJTrqNzEWuKPd8bm1AOCPy9JM-WzMR7gGl1zP1qWEvGwWW9JZZqFdRxP1GECGeHODZQWU&_nc_zt=23&_nc_ht=scontent-del3-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVSxuIFFNDhdpfJdcIooWVmCMwXqztumrhD9UH9tM8axg&oe=6B298617"
+                        },
+                        {
+                            "url": "https://scontent-del3-2.cdninstagram.com/v/t51.82787-15/704681284_18045475391773200_4563136281444970724_n.heic?stp=c0.126.1440.1440a_dst-jpg_e35_s240x240_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0OTc0NTIwNTE1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=s2-ERUgpQcMQ7kNvwHqHXoF&_nc_oc=AdrUawzeWtxEZYKULWhyJTrqNzEWuKPd8bm1AOCPy9JM-WzMR7gGl1zP1qWEvGwWW9JZZqFdRxP1GECGeHODZQWU&_nc_zt=23&_nc_ht=scontent-del3-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUa0CY7LW_xcCH7SlcPYRAfCZuzieInRojOUJQpyUD_3A&oe=6B298617"
+                        },
+                        {
+                            "url": "https://scontent-del3-2.cdninstagram.com/v/t51.82787-15/704681284_18045475391773200_4563136281444970724_n.heic?stp=c0.126.1440.1440a_dst-jpg_e35_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0OTc0NTIwNTE1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=s2-ERUgpQcMQ7kNvwHqHXoF&_nc_oc=AdrUawzeWtxEZYKULWhyJTrqNzEWuKPd8bm1AOCPy9JM-WzMR7gGl1zP1qWEvGwWW9JZZqFdRxP1GECGeHODZQWU&_nc_zt=23&_nc_ht=scontent-del3-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQW1yVNnipeCwziDCwNPEiSFFLDMBgRPLYm8Il6ObXZQKA&oe=6B298617"
+                        }
+                    ]
+                },
+                "media_type": 1,
+                "original_height": 1692,
+                "original_width": 1440,
+                "pk": "3901345449745205155",
+                "usertags": {
+                    "in": []
+                }
+            }
+        ],
+        "coauthor_producers": [],
+        "code": "DYkXZX5ibpA",
+        "comment_count": 2,
+        "commenting_disabled_for_viewer": null,
+        "display_uri": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWCKQ3rckKNQJejWISHKJ7_BrtCFCjLcEeYwS5lYcjvwA&oe=6B29B325",
+        "display_url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5ETSJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWpqxDfFP9xD421rO77HWk31GhBcMaLV9uYHEph1PsSyA&oe=6B29B325",
+        "edge_media_preview_like": {
+            "count": 20
+        },
+        "edge_media_to_caption": {
+            "edges": [
+                {
+                    "node": {
+                        "text": "Captures from a recently completed Residential Project"
+                    }
+                }
+            ]
+        },
+        "edge_media_to_parent_comment": {
+            "count": 2,
+            "edges": []
+        },
+        "edge_sidecar_to_children": {
+            "edges": [
+                {
+                    "node": {
+                        "__typename": "GraphImage",
+                        "accessibility_caption": "Photo by @sga.rchitects on May 20, 2026.",
+                        "display_url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5ETSJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWpqxDfFP9xD421rO77HWk31GhBcMaLV9uYHEph1PsSyA&oe=6B29B325",
+                        "is_video": false,
+                        "shortcode": "DYkXQD7pa2i",
+                        "video_url": null
+                    }
+                },
+                {
+                    "node": {
+                        "__typename": "GraphImage",
+                        "accessibility_caption": "Photo by @sga.rchitects on May 20, 2026.",
+                        "display_url": "https://scontent-del2-3.cdninstagram.com/v/t51.82787-15/704608942_18045475382773200_4762337968724516401_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0MDI0OTIwMjYzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5ETSJ9&_nc_ohc=JbfqK1Vpiu4Q7kNvwEEEzS8&_nc_oc=AdqfwZ0pMXfhf6Sj56Epp_fuHolEUKW0yn3jlhaGZC8crGMA7VSEwexfn723qnTn0tTqYM_BV32y5Vup-r4zj4XL&_nc_zt=23&_nc_ht=scontent-del2-3.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQV7uB823EV-TqI3flmH0oMprVZa9P9hH5XvBDEcMsOUew&oe=6B299299",
+                        "is_video": false,
+                        "shortcode": "DYkXQH4JMfH",
+                        "video_url": null
+                    }
+                },
+                {
+                    "node": {
+                        "__typename": "GraphImage",
+                        "accessibility_caption": "Photo by @sga.rchitects on May 20, 2026.",
+                        "display_url": "https://scontent-del3-2.cdninstagram.com/v/t51.82787-15/704681284_18045475391773200_4563136281444970724_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQ0OTc0NTIwNTE1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5ETSJ9&_nc_ohc=s2-ERUgpQcMQ7kNvwHqHXoF&_nc_oc=AdrUawzeWtxEZYKULWhyJTrqNzEWuKPd8bm1AOCPy9JM-WzMR7gGl1zP1qWEvGwWW9JZZqFdRxP1GECGeHODZQWU&_nc_zt=23&_nc_ht=scontent-del3-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWDVpid_FZs72AzFrsxDfVP2JG0pOjUmR58M_KMhznXMw&oe=6B298617",
+                        "is_video": false,
+                        "shortcode": "DYkXQQuJkej",
+                        "video_url": null
+                    }
+                }
+            ]
+        },
+        "id": "3901346075927755328",
+        "if_is_crawler": null,
+        "image_versions2": {
+            "additional_candidates": null,
+            "candidates": [
+                {
+                    "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5ETSJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWpqxDfFP9xD421rO77HWk31GhBcMaLV9uYHEph1PsSyA&oe=6B29B325"
+                },
+                {
+                    "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=dst-jpg_e35_p1080x1080_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXxIBAuxguKWzKC0-HSWq3wdL-wmcUSpczfRskoYVrwbw&oe=6B29B325"
+                },
+                {
+                    "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=dst-jpg_e35_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXpGDLsvVOyrBvcwnLJ-vH-TzdCqPkDcFP0mZv8C47vYw&oe=6B29B325"
+                },
+                {
+                    "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fdiJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXwiiDqweM1l0vGc2xBT5R8C_cKyWaDQpbadU4S6ZttQg&oe=6B29B325"
+                },
+                {
+                    "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUl_Etbf4B1OvSxiFS3TWCfRJz6NjNXu1UR8cE5yhBz2A&oe=6B29B325"
+                },
+                {
+                    "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=dst-jpg_e35_p320x320_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUIO71T2sgwASNMruIxcFt7vHcoPjQHIIegpfYEWUDXmw&oe=6B29B325"
+                },
+                {
+                    "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=dst-jpg_e35_s320x320_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUoY886jEHC1-o1bQq_sEM75g8sOogzEQOa6hife4HGQw&oe=6B29B325"
+                },
+                {
+                    "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s1080x1080_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWhotsjtGOSWSnlyMZYUfperSflJrrXrGdPhmr9rYypFw&oe=6B29B325"
+                },
+                {
+                    "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s750x750_sh2.08_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fZyJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXn-FEgHC7Ls8P4C6O8CsTiCyZF3lg0NmMKHIfJplADGQ&oe=6B29B325"
+                },
+                {
+                    "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s640x640_sh2.08_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fZyJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUXWV3J6PaGLX87obhM1kkqe9E_kXNRr-J4dTtJF9Kelg&oe=6B29B325"
+                },
+                {
+                    "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s480x480_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQV7N3wQMy3CIjl_sF1rBWEIwYLsjtOqECLWUcIYk8cOFQ&oe=6B29B325"
+                },
+                {
+                    "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s320x320_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQW-ZjFQpX6Pulh1FUkDuLdXT1G-1-dRP7uVyv3zQdEJwQ&oe=6B29B325"
+                },
+                {
+                    "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s240x240_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWEe73DNs0s4Kl6Yz27ntHqzbyMbl5K0kXCMFSNl5plKQ&oe=6B29B325"
+                },
+                {
+                    "url": "https://scontent-del2-2.cdninstagram.com/v/t51.82787-15/704592467_18045475379773200_8960212972648215446_n.heic?stp=c0.240.1440.1440a_dst-jpg_e35_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMTM0NTQzNjAxMzAxNDQzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CYyJ9&_nc_ohc=m_Z0dj1xO3EQ7kNvwHKmf9L&_nc_oc=AdobtfHIAw3RrYMk6cX4s13sQLZ03Sq3EyAIzP73f_3LZA8eYWwRNXL7k6-I5_Nf225hj0c7n6fbRTXK__8_nj_u&_nc_zt=23&_nc_ht=scontent-del2-2.cdninstagram.com&_nc_gid=jfuXlXpll9trEzsXB_s2Yw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWwBxsVDXCz8hGPMMnIsRQQmtjudxb1Anw0p0pPPtkeIg&oe=6B29B325"
+                }
+            ]
+        },
+        "is_video": false,
+        "like_and_view_counts_disabled": false,
+        "like_count": 20,
+        "location": {
+            "__typename": "XDTLocationDict",
+            "lat": 19.69826,
+            "lng": 84.81744,
+            "name": "Polasara",
+            "pk": 1024814256,
+            "profile_pic_url": null
+        },
+        "media_type": 8,
+        "original_height": 1920,
+        "original_width": 1440,
+        "owner": {
+            "full_name": "",
+            "id": "53240373199",
+            "username": "sga.rchitects"
+        },
+        "pk": "3901346075927755328",
+        "product_type": "carousel_container",
+        "related_topic_pills": [
+            {
+                "seo_canonical_url": null,
+                "topic_id": "modern-house-design",
+                "topic_name": "modern house design"
+            }
+        ],
+        "seo_canonical_url": null,
+        "seo_original_audio": null,
+        "shortcode": "DYkXZX5ibpA",
+        "taken_at": 1779296715,
+        "taken_at_timestamp": 1779296715,
+        "user": {
+            "__typename": "User",
+            "full_name": "",
+            "id": "17841453195995046",
+            "is_private": false,
+            "is_unpublished": false,
+            "is_verified": true,
+            "pk": "53240373199",
+            "profile_image_uri": "https://scontent-del3-1.cdninstagram.com/v/t51.2885-19/371110563_3388700384775952_5215449668348978322_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GKOyHhYQT69KAQoMAJKk3jnX-2BIbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=B1Y8igus32sQ7kNvwEzmirj&_nc_oc=Adqnl44tepgXiXiJSqPBxV7iRnHWrrtyw_0EMHWthORr73rtQkKISgRZ4JDF4onBnv_sQf6EkL3i6SXr1gXbRW00&_nc_zt=24&_nc_ht=scontent-del3-1.cdninstagram.com&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVaQqUM0ml7fTzW7g0a_vgoaqkvrS_b4zehFIYi0jvkkw&oe=6B299978",
+            "profile_pic_url": "https://scontent-del3-1.cdninstagram.com/v/t51.2885-19/371110563_3388700384775952_5215449668348978322_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GKOyHhYQT69KAQoMAJKk3jnX-2BIbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=B1Y8igus32sQ7kNvwEzmirj&_nc_oc=Adqnl44tepgXiXiJSqPBxV7iRnHWrrtyw_0EMHWthORr73rtQkKISgRZ4JDF4onBnv_sQf6EkL3i6SXr1gXbRW00&_nc_zt=24&_nc_ht=scontent-del3-1.cdninstagram.com&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVaQqUM0ml7fTzW7g0a_vgoaqkvrS_b4zehFIYi0jvkkw&oe=6B299978",
+            "seo_canonical_url": null,
+            "username": "sga.rchitects"
+        },
+        "usertags": {
+            "in": []
+        },
+        "video_duration": null,
+        "video_play_count": null,
+        "video_url": null,
+        "video_view_count": null
+    }
+}
