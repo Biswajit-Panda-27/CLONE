@@ -442,7 +442,7 @@ export const projects: Project[] = [
       {
         "src": "/media/sga/DPTNc3xiStw/DPTNc3xiStw.mp4",
         "poster": "/media/sga/DPTNc3xiStw/DPTNc3xiStw.jpg",
-        "title": "\"Om Jayanti Mangala Kali Bhadrakali Kapalini, Durga Kshama Shiva Dhatri Swaha Swadha Namostute\""
+        "title": "Festive Studio Greeting — Navratri Architectural Reel"
       }
     ]
   }

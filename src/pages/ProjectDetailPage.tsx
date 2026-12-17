@@ -18,7 +18,7 @@ export function ProjectDetailPage() {
     return (
       <div className="container" style={{ padding: '40px 20px' }}>
         <h1>Project not found</h1>
-        <Link to="/projets">← Back to Projects</Link>
+        <Link to="/projects">← Back to Projects</Link>
       </div>
     );
   }

@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { Layout } from "./components/layout/Layout";
 import { HomePage } from "./pages/HomePage";
 import { AgencyPage } from "./pages/AgencyPage";
@@ -11,11 +11,11 @@ import { ContactPage } from "./pages/ContactPage";
 
 const routeTitles: Record<string, string> = {
   "/": "Home - SGA Architects",
-  "/lagence": "Studio - SGA Architects",
-  "/projets": "Projects - SGA Architects",
-  "/actualites": "Reels & Updates - SGA Architects",
+  "/studio": "Studio - SGA Architects",
+  "/projects": "Projects - SGA Architects",
+  "/updates": "Reels & Updates - SGA Architects",
   "/contact": "Contact - SGA Architects",
-  "/recrutement": "Careers - SGA Architects",
+  "/careers": "Careers - SGA Architects",
 };
 
 function ScrollAndInitTrigger() {
@@ -38,6 +38,10 @@ function ScrollAndInitTrigger() {
     document.body.classList.remove("open", "changePage");
     document.body.style.opacity = "1";
     document.body.style.display = "";
+    const containerAllPage = document.getElementById("containerAllPage");
+    if (containerAllPage) {
+      containerAllPage.classList.remove("closeit", "closeitEnd");
+    }
     const mainEl = document.querySelector("main");
     if (mainEl) {
       (mainEl as HTMLElement).style.opacity = "1";
@@ -69,12 +73,16 @@ export default function App() {
       <Layout>
         <Routes>
           <Route path="/" element={<HomePage />} />
-          <Route path="/lagence" element={<AgencyPage />} />
-          <Route path="/projets" element={<ProjectsPage />} />
-          <Route path="/projets/:slug" element={<ProjectDetailPage />} />
-          <Route path="/actualites" element={<NewsPage />} />
-          <Route path="/recrutement" element={<RecruitmentPage />} />
+          <Route path="/studio" element={<AgencyPage />} />
+          <Route path="/projects" element={<ProjectsPage />} />
+          <Route path="/projects/:slug" element={<ProjectDetailPage />} />
+          <Route path="/updates" element={<NewsPage />} />
+          <Route path="/careers" element={<RecruitmentPage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route path="/lagence" element={<Navigate to="/studio" replace />} />
+          <Route path="/projets" element={<Navigate to="/projects" replace />} />
+          <Route path="/actualites" element={<Navigate to="/updates" replace />} />
+          <Route path="/recrutement" element={<Navigate to="/careers" replace />} />
         </Routes>
       </Layout>
     </BrowserRouter>
