@@ -1,0 +1,18 @@
+main {
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Ensure white logo and CLOSE text are visible when nav menu is open */
+nav.open ~ header .logo .blanc,
+body.open header .logo .blanc,
+header.open .logo .blanc {
+  opacity: 1 !important;
+}
+
+header .burger.open .text,
+nav.open ~ header .burger .text {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
