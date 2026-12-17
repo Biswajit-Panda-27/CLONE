@@ -10,15 +10,15 @@ export function ProjectDetailPage() {
 
   useEffect(() => {
     if (project) {
-      document.title = `${project.title} - ABCD Archi`;
+      document.title = `${project.title} - SGA Architects`;
     }
   }, [project]);
 
   if (!html) {
     return (
       <div className="container" style={{ padding: '40px 20px' }}>
-        <h1>Projet introuvable</h1>
-        <Link to="/projets">← Retour aux projets</Link>
+        <h1>Project not found</h1>
+        <Link to="/projets">← Back to Projects</Link>
       </div>
     );
   }

@@ -10,28 +10,28 @@ import { RecruitmentPage } from "./pages/RecruitmentPage";
 import { ContactPage } from "./pages/ContactPage";
 
 const routeTitles: Record<string, string> = {
-  "/": "Accueil - ABCD Archi",
-  "/lagence": "L'agence - ABCD Archi",
-  "/projets": "Projets - ABCD Archi",
-  "/actualites": "Actualités - ABCD Archi",
-  "/contact": "Contact - ABCD Archi",
-  "/recrutement": "Recrutement - ABCD Archi",
+  "/": "Home - SGA Architects",
+  "/lagence": "Studio - SGA Architects",
+  "/projets": "Projects - SGA Architects",
+  "/actualites": "Reels & Updates - SGA Architects",
+  "/contact": "Contact - SGA Architects",
+  "/recrutement": "Careers - SGA Architects",
 };
 
 function ScrollAndInitTrigger() {
   const { pathname } = useLocation();
   useEffect(() => {
     const handleClick = (e: MouseEvent) => {
-      const anchor = (e.target as HTMLElement)?.closest('a');
-      const href = anchor?.getAttribute('href');
-      if (href && href.startsWith('/') && href !== window.location.pathname) {
+      const anchor = (e.target as HTMLElement)?.closest("a");
+      const href = anchor?.getAttribute("href");
+      if (href && href.startsWith("/") && href !== window.location.pathname) {
         setTimeout(() => {
           window.location.href = href;
         }, 400);
       }
     };
-    document.addEventListener('click', handleClick, true);
-    return () => document.removeEventListener('click', handleClick, true);
+    document.addEventListener("click", handleClick, true);
+    return () => document.removeEventListener("click", handleClick, true);
   }, []);
   useEffect(() => {
     document.body.classList.add("loaded");
